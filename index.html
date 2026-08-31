@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Genshin Archive</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/images.css">
+</head>
+
+<body>
+
+<!-- ==================================================
+     CELESTIAL SCROLL INDICATOR
+================================================== -->
+
+<div class="celestial-scroll" aria-hidden="true">
+
+    <div class="celestial-scroll-line"></div>
+
+    <div class="celestial-scroll-star">
+        ✦
+    </div>
+
+</div>
+
+<!-- ==================================================
+     BACKGROUND AUDIO
+================================================== -->
+
+<audio
+    id="archive-audio"
+    src="audio/archive-theme.mp3"
+    loop
+    autoplay
+    preload="auto"
+></audio>
+
+<button
+    class="audio-toggle"
+    id="audio-toggle"
+    type="button"
+    aria-label="Toggle background music"
+>
+    <span class="audio-icon">♪</span>
+    <span class="audio-status">AUDIO // OFF</span>
+</button>
+
+    <!-- =========================================
+         HERO / CELESTIAL ENTRY
+    ========================================== -->
+
+    <header class="hero" id="home">
+
+        <!-- Celestial background effects -->
+        <div class="hero-sky" aria-hidden="true">
+
+            <div class="celestial-glow glow-one"></div>
+            <div class="celestial-glow glow-two"></div>
+
+            <div class="celestial-ring ring-one"></div>
+            <div class="celestial-ring ring-two"></div>
+            <div class="celestial-ring ring-three"></div>
+
+            <span class="star star-one">✦</span>
+            <span class="star star-two">✧</span>
+            <span class="star star-three">✦</span>
+            <span class="star star-four">✧</span>
+
+            <div class="particle-field" aria-hidden="true">
+    <span class="particle p1"></span>
+    <span class="particle p2"></span>
+    <span class="particle p3"></span>
+    <span class="particle p4"></span>
+    <span class="particle p5"></span>
+    <span class="particle p6"></span>
+    <span class="particle p7"></span>
+    <span class="particle p8"></span>
+    <span class="particle p9"></span>
+    <span class="particle p10"></span>
+    <span class="particle p11"></span>
+    <span class="particle p12"></span>
+            </div>
+
+        </div>
+
+
+        <!-- Small archive information -->
+        <div class="hero-meta">
+
+            <p class="hero-record">
+                CELESTIAL RECORD // 001
+            </p>
+
+            <p class="hero-location">
+                TEYVAT ARCHIVE
+            </p>
+
+        </div>
+
+
+        <!-- Main title -->
+        <div class="hero-content">
+
+            <p class="hero-eyebrow">
+                Records Beyond the Stars
+            </p>
+
+            <div class="hero-title-wrap">
+
+                <h1 class="hero-title">
+                    <span class="title-genshin">
+                        Genshin
+                    </span>
+
+                    <span class="title-archive">
+                        Archive
+                    </span>
+                </h1>
+
+                <span class="title-star" aria-hidden="true">
+                    ✦
+                </span>
+
+            </div>
+
+            <p class="hero-description">
+                A celestial collection of characters,
+                stories and records across Teyvat.
+            </p>
+
+
+            <a href="#archivist" class="hero-enter">
+                <span>Enter Archive</span>
+                <span class="enter-arrow">↓</span>
+            </a>
+
+        </div>
+
+
+        <!-- Decorative bottom line -->
+        <div class="hero-orbit">
+
+            <span class="orbit-line"></span>
+
+            <span class="orbit-symbol">
+                ✦
+            </span>
+
+            <span class="orbit-line"></span>
+
+        </div>
+
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+
+            <span>SCROLL</span>
+
+            <div class="scroll-line"></div>
+
+        </div>
+
+    </header>
+
+
+
+<!-- =========================================
+     THE ARCHIVIST
+========================================== -->
+
+<section class="archivist-section" id="archivist">
+
+    <!-- Background decoration -->
+    <div class="archivist-background" aria-hidden="true">
+
+        <span class="archivist-number">
+            02
+        </span>
+
+        <div class="archivist-glow"></div>
+
+        <span class="archivist-star">
+            ✦
+        </span>
+
+    </div>
+
+
+    <!-- Section label -->
+    <div class="section-meta reveal">
+
+        <span>02</span>
+
+        <span class="meta-line"></span>
+
+        <span>ARCHIVIST</span>
+
+    </div>
+
+
+    <!-- Main layout -->
+    <div class="archivist-layout">
+
+
+        <!-- LEFT -->
+        <div class="archivist-heading">
+
+            <p class="archivist-eyebrow reveal">
+                Keeper of the Archive
+            </p>
+
+            <h2>
+
+                <span class="archivist-the reveal-left">
+                    The
+                </span>
+
+                <span class="archivist-title reveal-right">
+                    Archivist
+                </span>
+
+            </h2>
+
+        </div>
+
+
+        <!-- RIGHT -->
+        <div class="archivist-info">
+
+            <div class="archivist-name reveal">
+
+                <span class="record-label">
+                    PROFILE RECORD // 001
+                </span>
+
+                <h3>Isha</h3>
+
+                <p>
+                    Designer, developer and creator
+                    exploring interactive experiences
+                    through design and code.
+                </p>
+
+            </div>
+
+
+            <!-- Roles -->
+            <div class="archivist-roles">
+
+                <span class="reveal">Designer</span>
+                <span class="reveal">Developer</span>
+                <span class="reveal">Creator</span>
+
+            </div>
+
+
+            <!-- Skills -->
+            <div class="archivist-skills reveal">
+
+                <p class="skills-label">
+                    CURRENT KNOWLEDGE
+                </p>
+
+                <div class="skill-list">
+
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Photoshop</span>
+                    <span>Illustrator</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bottom quote -->
+    <div class="archivist-quote reveal">
+
+        <span class="quote-star">✦</span>
+
+        <p>
+            Every archive needs someone
+            to preserve its stories.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     03 / THE FIRST RECORD
+========================================== -->
+
+<section class="journey-section" id="journey">
+
+    <!-- Background decoration -->
+    <div class="journey-background" aria-hidden="true">
+
+        <span class="journey-number">
+            03
+        </span>
+
+        <div class="journey-glow journey-glow-one"></div>
+        <div class="journey-glow journey-glow-two"></div>
+
+        <span class="journey-star journey-star-one">✦</span>
+        <span class="journey-star journey-star-two">✧</span>
+
+    </div>
+
+
+    <!-- Section label -->
+    <div class="section-meta reveal">
+
+        <span>03</span>
+
+        <span class="meta-line"></span>
+
+        <span>JOURNEY RECORD</span>
+
+    </div>
+
+
+    <!-- Main heading -->
+    <div class="journey-heading">
+
+        <p class="journey-eyebrow reveal">
+            The First Record
+        </p>
+
+        <h2>
+
+            <span class="journey-title-one reveal-left">
+                My Journey
+            </span>
+
+            <span class="journey-title-two reveal-right">
+                Through Teyvat
+            </span>
+
+        </h2>
+
+        <p class="journey-intro reveal">
+            Before Teyvat became familiar,
+            it was simply a game I was waiting for.
+        </p>
+
+    </div>
+
+
+    <!-- =========================================
+         JOURNEY TIMELINE
+    ========================================== -->
+
+    <div class="journey-timeline">
+
+        <!-- Timeline rail -->
+        <div class="timeline-rail" aria-hidden="true">
+
+            <div class="timeline-progress"></div>
+
+        </div>
+
+
+        <!-- =====================================
+             RECORD 01
+        ====================================== -->
+
+        <article class="journey-record record-left">
+
+            <div class="timeline-marker" aria-hidden="true">
+                <span>✦</span>
+            </div>
+
+            <div class="journey-record-content reveal-left">
+
+                <span class="record-number">
+                    RECORD // 001
+                </span>
+
+                <span class="record-year">
+                    2020
+                </span>
+
+                <h3>
+                    Before Release
+                </h3>
+
+                <p>
+                    I saw an ad for Genshin Impact before
+                    the game was released. Something about
+                    it immediately caught my attention.
+                    I looked it up, found the release date,
+                    and marked it on my phone calendar.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             RECORD 02
+        ====================================== -->
+
+        <article class="journey-record record-right">
+
+            <div class="timeline-marker" aria-hidden="true">
+                <span>✧</span>
+            </div>
+
+            <div class="journey-record-content reveal-right">
+
+                <span class="record-number">
+                    RECORD // 002
+                </span>
+
+                <span class="record-year">
+                    RELEASE DAY
+                </span>
+
+                <h3>
+                    The Reroll Era
+                </h3>
+
+                <p>
+                    When the game finally released,
+                    I was ready — except my journey did not
+                    exactly begin right away.
+                </p>
+
+                <p class="record-side-note">
+                    I spent almost an entire week rerolling.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             RECORD 03
+        ====================================== -->
+
+        <article class="journey-record record-left">
+
+            <div class="timeline-marker" aria-hidden="true">
+                <span>✦</span>
+            </div>
+
+            <div class="journey-record-content reveal-left">
+
+                <span class="record-number">
+                    RECORD // 003
+                </span>
+
+                <span class="record-year">
+                    ACCOUNT SELECTED
+                </span>
+
+                <h3>
+                    Enter Teyvat
+                </h3>
+
+                <p>
+                    Eventually, I settled on an account.
+                    That was the moment my actual journey
+                    through Teyvat began.
+                </p>
+
+                <blockquote>
+                    “It felt like the kind of game
+                    my inner child would have gone crazy for.”
+                </blockquote>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             RECORD 04
+        ====================================== -->
+
+        <article class="journey-record record-right">
+
+            <div class="timeline-marker" aria-hidden="true">
+                <span>✧</span>
+            </div>
+
+            <div class="journey-record-content reveal-right">
+
+                <span class="record-number">
+                    RECORD // 004
+                </span>
+
+                <span class="record-year">
+                    MONDSTADT / LIYUE
+                </span>
+
+                <h3>
+                    The Exploration Era
+                </h3>
+
+                <p>
+                    I was completely hooked on exploring.
+                    Mondstadt and Liyue became the first
+                    places I really knew inside and out.
+                </p>
+
+                <div class="exploration-record">
+
+                    <div>
+
+                        <span class="exploration-value">
+                            100%
+                        </span>
+
+                        <span class="exploration-label">
+                            Mondstadt
+                        </span>
+
+                    </div>
+
+                    <div>
+
+                        <span class="exploration-value">
+                            100%
+                        </span>
+
+                        <span class="exploration-label">
+                            Liyue
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             RECORD 05 / TRANSITION
+        ====================================== -->
+
+        <article class="journey-record journey-final-record">
+
+            <div class="timeline-marker final-marker" aria-hidden="true">
+                <span>✦</span>
+            </div>
+
+            <div class="journey-final-content reveal">
+
+                <span class="record-number">
+                    RECORD // 005
+                </span>
+
+                <p class="final-record-small">
+                    And somewhere along the way...
+                </p>
+
+                <h3>
+                    There was
+                    <span>Xiao.</span>
+                </h3>
+
+                <p>
+                    The gloomy, grumpy Yaksha who somehow
+                    became the reason I kept coming back.
+                </p>
+
+                <a href="#xiao-record" class="journey-next">
+                    Open Record 005
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     05 / SUMERU RECORD
+========================================== -->
+
+<section class="sumeru-section" id="sumeru">
+
+    <!-- Decorative background -->
+    <div class="sumeru-background" aria-hidden="true">
+
+        <span class="sumeru-number">
+            05
+        </span>
+
+        <div class="sumeru-glow glow-sumeru-one"></div>
+        <div class="sumeru-glow glow-sumeru-two"></div>
+
+        <div class="sumeru-orbit orbit-sumeru-one"></div>
+        <div class="sumeru-orbit orbit-sumeru-two"></div>
+
+        <span class="sumeru-star star-sumeru-one">✦</span>
+        <span class="sumeru-star star-sumeru-two">✧</span>
+
+    </div>
+
+
+    <!-- Section label -->
+    <div class="section-meta reveal">
+
+        <span>05</span>
+
+        <span class="meta-line"></span>
+
+        <span>FAVORITE CHAPTER</span>
+
+    </div>
+
+
+    <!-- =========================================
+         OPENING
+    ========================================== -->
+
+    <div class="sumeru-heading">
+
+        <p class="sumeru-eyebrow reveal">
+            A Place I Didn't Expect To Love
+        </p>
+
+        <h2>
+
+            <span class="sumeru-title-small reveal-left">
+                Then Came
+            </span>
+
+            <span class="sumeru-title-main reveal-right">
+                Sumeru
+            </span>
+
+        </h2>
+
+        <div class="sumeru-opening-copy reveal">
+
+            <span class="record-label">
+                ARCHIVE ENTRY // 005
+            </span>
+
+            <p>
+                People may have their opinions,
+                but Sumeru became one of my favorite
+                chapters of my journey through Teyvat.
+            </p>
+
+        </div>
+
+    </div>
+
+<!-- =========================================
+     SUMERU SCENERY
+========================================== -->
+
+<div class="sumeru-scenery-wrap reveal">
+
+    <img
+        src="images/sumeru/sumeru-scenery.png"
+        alt="Sumeru scenery"
+        class="sumeru-scenery"
+    >
+
+    <div class="sumeru-scenery-overlay"></div>
+
+    <span class="sumeru-scenery-label">
+        LOCATION RECORD // SUMERU
+    </span>
+
+</div>
+
+
+    <!-- =========================================
+         WHY SUMERU
+    ========================================== -->
+
+    <div class="sumeru-story">
+
+        <div class="sumeru-story-left">
+
+            <span class="story-index reveal">
+                01
+            </span>
+
+            <h3 class="reveal-left">
+                The World
+            </h3>
+
+            <p class="reveal">
+                Sumeru was one of those places I genuinely
+                enjoyed exploring. The environments, the
+                atmosphere, and the scenery made wandering
+                around feel worth it.
+            </p>
+
+        </div>
+
+
+        <div class="sumeru-center-symbol reveal" aria-hidden="true">
+
+            <span>✦</span>
+
+            <div class="sumeru-center-line"></div>
+
+        </div>
+
+
+        <div class="sumeru-story-right">
+
+            <span class="story-index reveal">
+                02
+            </span>
+
+            <h3 class="reveal-right">
+                The Experience
+            </h3>
+
+            <p class="reveal">
+                Even with quests that felt like they
+                lasted forever, I still had a lot of fun
+                experiencing the region and everything
+                happening around it.
+            </p>
+
+            <p class="sumeru-side-note reveal">
+                The lack of a skip button, however,
+                tested my patience.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         SCARAMOUCHE REVEAL
+    ========================================== -->
+
+    <div class="wanderer-record">
+
+        <div class="wanderer-record-meta reveal">
+
+            <span>
+                CHARACTER RECORD
+            </span>
+
+            <span>
+                SECOND FAVORITE
+            </span>
+
+        </div>
+
+
+        <div class="wanderer-title">
+
+            <span class="wanderer-small reveal-left">
+                And after waiting
+            </span>
+
+            <span class="wanderer-big reveal-right">
+                so long...
+            </span>
+
+        </div>
+
+
+        <div class="wanderer-main">
+            
+<div class="wanderer-art-wrap reveal">
+
+    <span class="wanderer-frame-star frame-star-left">
+        ✦
+    </span>
+
+    <img
+        src="images/sumeru/scaramouche.png"
+        alt="Scaramouche / Wanderer"
+        class="wanderer-art"
+    >
+
+    <span class="wanderer-frame-star frame-star-right">
+        ✦
+    </span>
+
+</div>
+
+            <div class="wanderer-copy">
+
+                <span class="record-label reveal">
+                    RECORD // SCARAMOUCHE
+                </span>
+
+                <h3 class="reveal-right">
+                    Wanderer
+                </h3>
+
+                <p class="reveal">
+                    Sumeru also became the home of my
+                    second favorite character — Scaramouche.
+                    After waiting for what felt like forever,
+                    seeing him finally become playable made
+                    this chapter even more memorable.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         LONG QUEST JOKE
+    ========================================== -->
+
+    <div class="sumeru-quest-record reveal">
+
+        <span class="quest-record-label">
+            ARCHIVE OBSERVATION // 005-B
+        </span>
+
+        <p class="quest-small">
+            Sumeru Archon Quest
+        </p>
+
+        <p class="quest-big">
+            Very fun.
+        </p>
+
+        <p class="quest-bigger">
+            Very long.
+        </p>
+
+        <span class="quest-footnote">
+            SKIP BUTTON // NOT FOUND
+        </span>
+
+    </div>
+
+
+    <!-- =========================================
+         CLOSING
+    ========================================== -->
+
+    <div class="sumeru-closing">
+
+        <span class="sumeru-closing-star reveal">
+            ✦
+        </span>
+
+        <p class="reveal">
+            Long quests and all,
+            Sumeru remains one of the chapters
+            I remember most fondly.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     06 / COMBAT LOG
+========================================== -->
+
+<section class="combat-section" id="combat">
+
+    <!-- GAMEPLAY VIDEO -->
+    <div class="combat-video-wrap">
+
+        <video
+            class="combat-video"
+            muted
+            playsinline
+            preload="metadata"
+        >
+            <source
+                src="images/xiao/xiao-combat.mp4"
+                type="video/mp4"
+            >
+        </video>
+
+        <div class="combat-video-overlay"></div>
+
+
+        <div class="combat-video-shade"></div>
+        <div class="combat-scanlines"></div>
+
+    </div>
+
+
+    <!-- =====================================
+         HUD FRAME
+    ====================================== -->
+
+    <div class="combat-hud">
+
+        <!-- TOP -->
+        <div class="combat-top">
+
+            <div class="combat-system">
+                <span class="system-dot"></span>
+
+                <span>
+                    ARCHIVE SYSTEM
+                </span>
+            </div>
+
+            <span>
+                COMBAT LOG // 006
+            </span>
+
+        </div>
+
+
+        <!-- CORNER DETAILS -->
+        <span class="hud-corner corner-tl"></span>
+        <span class="hud-corner corner-tr"></span>
+        <span class="hud-corner corner-bl"></span>
+        <span class="hud-corner corner-br"></span>
+
+
+        <!-- =================================
+             CENTER READOUT
+        ================================== -->
+
+        <div class="combat-center">
+
+            <p class="combat-status">
+                ANALYZING COMBAT RECORD
+            </p>
+
+            <div class="damage-readout">
+
+                <span
+                    class="damage-number"
+                    data-damage="1284729"
+                >
+                    0000000
+                </span>
+
+                <span class="damage-label">
+                    DAMAGE RECORDED
+                </span>
+
+            </div>
+
+            <div class="combat-alert">
+                <span>△</span>
+                NEW RECORD DETECTED
+                <span>△</span>
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             LEFT DATA
+        ================================== -->
+
+        <div class="combat-panel combat-panel-left">
+
+            <span class="panel-label">
+                ACTIVE UNIT
+            </span>
+
+            <h3>
+                XIAO
+            </h3>
+
+            <div class="combat-data-row">
+
+                <span>STATUS</span>
+                <strong>MAIN</strong>
+
+            </div>
+
+            <div class="combat-data-row">
+
+                <span>ROLE</span>
+                <strong>DPS</strong>
+
+            </div>
+
+            <div class="combat-data-row">
+
+                <span>LOYALTY</span>
+                <strong>PERMANENT</strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             RIGHT DATA
+        ================================== -->
+
+        <div class="combat-panel combat-panel-right">
+
+            <span class="panel-label">
+                CURRENT OBJECTIVE
+            </span>
+
+            <p>
+                Beat my personal
+                highest damage.
+            </p>
+
+            <div class="objective-status">
+
+                <span></span>
+
+                IN PROGRESS
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             BOTTOM LOOP
+        ================================== -->
+
+        <div class="combat-loop">
+
+            <span>PULL</span>
+            <i></i>
+
+            <span>BUILD</span>
+            <i></i>
+
+            <span>TEST</span>
+            <i></i>
+
+            <span>DAMAGE</span>
+            <i></i>
+
+            <span>REPEAT</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         SCROLL STORY
+    ====================================== -->
+
+    <div class="combat-scroll">
+
+        <div
+            class="combat-beat"
+            data-combat-beat="1"
+        >
+
+            <span>
+                COMBAT RECORD // 01
+            </span>
+
+            <p>
+                Exploring was only part
+                of the fun.
+            </p>
+
+        </div>
+
+
+        <div
+            class="combat-beat"
+            data-combat-beat="2"
+        >
+
+            <span>
+                COMBAT RECORD // 02
+            </span>
+
+            <p>
+                Build.
+                Test.
+                Improve.
+                Repeat.
+            </p>
+
+        </div>
+
+
+        <div
+            class="combat-beat combat-beat-big"
+            data-combat-beat="3"
+        >
+
+            <span>
+                PRIMARY OBJECTIVE
+            </span>
+
+            <p>
+                BIG PP
+                <strong>DAMAGE.</strong>
+            </p>
+
+        </div>
+
+
+        <div
+            class="combat-beat"
+            data-combat-beat="4"
+        >
+
+            <span>
+                NEW CHARACTER RELEASED
+            </span>
+
+            <p>
+                And somehow...
+                the cycle begins again.
+            </p>
+
+        </div>
+
+
+        <div
+            class="combat-beat combat-final-beat"
+            data-combat-beat="5"
+        >
+
+            <span>
+                SECONDARY OBJECTIVE
+            </span>
+
+            <p>
+                Prove Xiao
+                is still meta.
+            </p>
+
+            <small>
+                STATUS // ONGOING
+            </small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     07 / PLACES I RETURN TO
+================================================== -->
+
+<section class="places-section" id="places">
+
+    <!-- =========================================
+         INTRO
+    ========================================== -->
+
+    <div class="places-intro">
+
+        <div class="places-intro-top">
+
+            <span>
+                ARCHIVE // 007
+            </span>
+
+            <span>
+                TRAVEL RECORDS
+            </span>
+
+        </div>
+
+
+        <div class="places-intro-title">
+
+            <span class="places-title-small">
+                Places I
+            </span>
+
+            <span class="places-title-main">
+                Return To
+            </span>
+
+        </div>
+
+
+        <div class="places-intro-bottom">
+
+            <p>
+                Some places become familiar
+                enough that finding my way
+                back feels almost automatic.
+            </p>
+
+            <span class="places-scroll-hint">
+                SCROLL TO TRAVEL
+                <i>→</i>
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==================================================
+         HORIZONTAL WORLD
+    ================================================== -->
+
+    <div class="places-sticky">
+
+        <div class="places-track">
+
+
+            <!-- ==================================================
+                 01 / LIYUE
+            ================================================== -->
+
+            <article
+                class="place-panel place-liyue"
+                data-place="liyue"
+            >
+
+                <!-- background -->
+                <div class="place-background">
+
+                    <div class="place-image-wrap">
+
+    <img
+        src="images/places/liyue.png"
+        alt="Liyue scenery"
+        class="place-image place-image-liyue"
+    >
+
+</div>
+
+                    <div class="place-overlay"></div>
+
+                    <span class="place-giant-number">
+                        01
+                    </span>
+
+                </div>
+
+
+                <!-- top -->
+                <div class="place-top">
+
+                    <span>
+                        LOCATION // 001
+                    </span>
+
+                    <span>
+                        LIYUE
+                    </span>
+
+                </div>
+
+
+                <!-- title -->
+                <div class="place-name">
+
+                    <span class="place-name-small">
+                        Back to
+                    </span>
+
+                    <h2>
+                        Liyue
+                    </h2>
+
+                </div>
+
+
+                <!-- description -->
+                <div class="place-story">
+
+                    <span class="place-tag">
+                        NOSTALGIA
+                    </span>
+
+                    <p>
+                        Old places just feel different.
+                        Liyue is one of those places I can
+                        return to and immediately feel
+                        nostalgic.
+                    </p>
+
+                    <p class="place-note">
+                        Xiao being here absolutely helps.
+                    </p>
+
+                </div>
+
+
+                <!-- coordinate detail -->
+                <div class="place-coordinate">
+
+                    <span>TEYVAT</span>
+
+                    <i></i>
+
+                    <span>RETURN FREQUENCY // HIGH</span>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ==================================================
+                 02 / INAZUMA
+            ================================================== -->
+
+            <article
+                class="place-panel place-inazuma"
+                data-place="inazuma"
+            >
+
+                <!-- decorative petals -->
+
+                <div
+                    class="sakura-field"
+                    aria-hidden="true"
+                >
+                    <span>✦</span>
+                    <span>✦</span>
+                    <span>✦</span>
+                    <span>✦</span>
+                    <span>✦</span>
+                    <span>✦</span>
+                </div>
+
+
+                <div class="place-background">
+
+                   <div class="place-image-wrap">
+
+    <img
+        src="images/places/inazuma.png"
+        alt="Inazuma scenery"
+        class="place-image place-image-inazuma"
+    >
+
+</div>
+
+                    <div class="place-overlay"></div>
+
+                    <span class="place-giant-number">
+                        02
+                    </span>
+
+                </div>
+
+
+                <div class="place-top">
+
+                    <span>
+                        LOCATION // 002
+                    </span>
+
+                    <span>
+                        INAZUMA
+                    </span>
+
+                </div>
+
+
+                <div class="place-name">
+
+                    <span class="place-name-small">
+                        Among the
+                    </span>
+
+                    <h2>
+                        Sakura
+                    </h2>
+
+                </div>
+
+
+                <div class="place-story">
+
+                    <span class="place-tag">
+                        DAMAGE TESTING FACILITY
+                    </span>
+
+                    <p>
+                        Sometimes I come back just to see
+                        the sakura blossoms again.
+                    </p>
+
+                    <p class="place-note">
+                        Sometimes I come back because
+                        Raiden Shogun needs to help me
+                        test my damage.
+                    </p>
+
+                </div>
+
+
+                <!-- little joke record -->
+
+                <div class="raiden-record">
+
+                    <span>
+                        WEEKLY BOSS
+                    </span>
+
+                    <strong>
+                        RAIDEN SHOGUN
+                    </strong>
+
+                    <small>
+                        EMPLOYMENT STATUS //
+                        PERSONAL DAMAGE TEST DUMMY
+                    </small>
+
+                </div>
+
+
+                <div class="place-coordinate">
+
+                    <span>INAZUMA</span>
+
+                    <i></i>
+
+                    <span>SAKURA STATUS // BLOOMING</span>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ==================================================
+                 03 / NOD-KRAI
+            ================================================== -->
+
+            <article
+                class="place-panel place-nodkrai"
+                data-place="nodkrai"
+            >
+
+                <div class="place-background">
+
+                   <div class="place-image-wrap">
+
+    <img
+        src="images/places/nod-krai.png"
+        alt="Nod-Krai scenery"
+        class="place-image place-image-nodkrai"
+    >
+
+</div>
+                    <div class="place-overlay"></div>
+
+                    <span class="place-giant-number">
+                        03
+                    </span>
+
+                </div>
+
+
+                <div class="place-top">
+
+                    <span>
+                        LOCATION // 003
+                    </span>
+
+                    <span>
+                        NOD-KRAI
+                    </span>
+
+                </div>
+
+
+                <!-- Special larger title -->
+
+                <div class="nodkrai-title">
+
+                    <span>
+                        There are places
+                        that make me stop.
+                    </span>
+
+                    <h2>
+                        Nod-Krai
+                    </h2>
+
+                </div>
+
+
+                <div class="nodkrai-island">
+
+                    <span class="place-tag">
+                        SECOND FAVORITE
+                    </span>
+
+                    <span class="island-label">
+                        HIISI ISLAND
+                    </span>
+
+                    <p>
+                        Some places are hard to explain
+                        beyond a simple —
+                    </p>
+
+                    <strong>
+                        wow.
+                    </strong>
+
+                    <p>
+                        The scenery in Nod-Krai is
+                        beautiful, but Hiisi Island
+                        especially became one of those
+                        places where I just want to stop
+                        and look around.
+                    </p>
+
+                </div>
+
+
+                <!-- moon graphic -->
+                <div
+                    class="nodkrai-moon"
+                    aria-hidden="true"
+                >
+
+                    <div class="moon-circle"></div>
+
+                    <span>✦</span>
+
+                </div>
+
+
+                <div class="place-coordinate">
+
+                    <span>HIISI ISLAND</span>
+
+                    <i></i>
+
+                    <span>ARCHIVE RANK // 02</span>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ==================================================
+                 04 / FONTAINE
+            ================================================== -->
+
+            <article
+                class="place-panel place-fontaine"
+                data-place="fontaine"
+            >
+
+                <!-- water rings -->
+
+                <div
+                    class="water-rings"
+                    aria-hidden="true"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+
+                <div class="place-background">
+
+                    <div class="place-image-wrap">
+
+    <img
+        src="images/places/fontaine.png"
+        alt="Fontaine scenery"
+        class="place-image place-image-fontaine"
+    >
+
+</div>
+
+                    <div class="place-overlay"></div>
+
+                    <span class="place-giant-number">
+                        04
+                    </span>
+
+                </div>
+
+
+                <div class="place-top">
+
+                    <span>
+                        LOCATION // 004
+                    </span>
+
+                    <span>
+                        FONTAINE
+                    </span>
+
+                </div>
+
+
+                <div class="place-name">
+
+                    <span class="place-name-small">
+                        Sometimes I just
+                    </span>
+
+                    <h2>
+                        Wander
+                    </h2>
+
+                </div>
+
+
+                <div class="place-story fontaine-story">
+
+                    <span class="place-tag">
+                        CURRENT OBJECTIVE
+                    </span>
+
+                    <p>
+                        Not every visit needs a deep reason.
+                    </p>
+
+                    <p>
+                        Sometimes I just want to drive
+                        across the water and—
+                    </p>
+
+                </div>
+
+
+                <!-- WEEEEEE -->
+
+                <div class="fontaine-wee">
+
+                    <span class="wee-small">
+                        go
+                    </span>
+
+                    <strong>
+                        WEEEEEE
+                    </strong>
+
+                    <span class="wee-arrow">
+                        →→→
+                    </span>
+
+                </div>
+
+
+                <div class="place-coordinate">
+
+                    <span>FONTAINE</span>
+
+                    <i></i>
+
+                    <span>DESTINATION // WHO KNOWS</span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==================================================
+         EXIT
+    ================================================== -->
+
+    <div class="places-exit">
+
+        <span>
+            ✦
+        </span>
+
+        <p>
+            Sometimes returning is part
+            of the journey too.
+        </p>
+
+        <small>
+            END OF TRAVEL RECORD // 007
+        </small>
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+     08-B / BELOVED RECORD — XIAO
+================================================== -->
+
+<section class="xiao-section" id="xiao-record">
+
+    <!-- =========================================
+         CELESTIAL BACKGROUND
+    ========================================== -->
+
+    <div class="xiao-background" aria-hidden="true">
+
+        <div class="xiao-glow xiao-glow-one"></div>
+        <div class="xiao-glow xiao-glow-two"></div>
+
+        <div class="xiao-ring xiao-ring-one"></div>
+        <div class="xiao-ring xiao-ring-two"></div>
+        <div class="xiao-ring xiao-ring-three"></div>
+
+        <span class="xiao-star xiao-star-one">✦</span>
+        <span class="xiao-star xiao-star-two">✧</span>
+        <span class="xiao-star xiao-star-three">✦</span>
+
+    </div>
+
+
+    <!-- =========================================
+         OPENING WARNING
+    ========================================== -->
+
+    <div class="xiao-warning">
+
+        <span>
+            ARCHIVE WARNING
+        </span>
+
+        <i></i>
+
+        <span>
+            OBJECTIVITY COMPROMISED
+        </span>
+
+    </div>
+
+
+    <!-- =========================================
+         INTRO
+    ========================================== -->
+
+    <div class="xiao-intro">
+
+        <span class="xiao-record-label">
+            BELOVED RECORD // 001
+        </span>
+
+        <p class="xiao-intro-small">
+            Of every record preserved
+            throughout this archive...
+        </p>
+
+        <h2>
+            The reason
+            <span>I stayed.</span>
+        </h2>
+
+    </div>
+
+
+    <!-- =========================================
+         MAIN XIAO FEATURE
+    ========================================== -->
+
+    <div class="xiao-feature">
+
+        <!-- giant background typography -->
+        <span class="xiao-name-bg" aria-hidden="true">
+            XIAO
+        </span>
+
+
+<!-- =========================================
+     XIAO CINEMATIC
+========================================== -->
+
+<div class="xiao-video-wrap">
+
+    <video
+        class="xiao-full-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+    >
+        <source
+            src="images/xiao/xiao-intro.mp4"
+            type="video/mp4"
+        >
+    </video>
+
+    <div class="xiao-video-overlay"></div>
+
+    <div class="xiao-video-meta">
+
+        <span>
+            ARCHIVE SUBJECT // 001
+        </span>
+
+        <span>
+            BELOVED RECORD
+        </span>
+
+    </div>
+
+</div>
+
+        <!-- main information -->
+        <div class="xiao-copy">
+
+            <span class="xiao-label">
+                FAVORITE CHARACTER
+            </span>
+
+            <h3>
+                Xiao
+            </h3>
+
+            <p>
+                The gloomy, grumpy Yaksha who somehow
+                became the reason I kept returning
+                to Genshin.
+            </p>
+
+            <p>
+                Out of every character I met across
+                Teyvat, Xiao was the one who stayed
+                at the top.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         VERY NORMAL APPRECIATION
+    ========================================== -->
+
+    <div class="xiao-appreciation">
+
+        <div class="appreciation-heading">
+
+            <span>
+                PERSONAL RECORD // 001-A
+            </span>
+
+            <h3>
+                Completely
+                <em>normal</em>
+                appreciation.
+            </h3>
+
+        </div>
+
+
+        <div class="appreciation-grid">
+
+            <div class="appreciation-item">
+
+                <span class="appreciation-number">
+                    01
+                </span>
+
+                <h4>
+                    Design
+                </h4>
+
+                <p>
+                    Beautiful. Gorgeous. Perfect.
+                    I will not be taking questions.
+                </p>
+
+            </div>
+
+
+            <div class="appreciation-item">
+
+                <span class="appreciation-number">
+                    02
+                </span>
+
+                <h4>
+                    Personality
+                </h4>
+
+                <p>
+                    Gloomy. Grumpy. Quiet.
+                    Apparently exactly my type.
+                </p>
+
+            </div>
+
+
+            <div class="appreciation-item">
+
+                <span class="appreciation-number">
+                    03
+                </span>
+
+                <h4>
+                    Gameplay
+                </h4>
+
+                <p>
+                    Years later and I am still trying
+                    to make this man hit increasingly
+                    irresponsible numbers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         MAIN STATUS / FAKE ARCHIVE DATA
+    ========================================== -->
+
+    <div class="xiao-status">
+
+        <div class="xiao-status-top">
+
+            <span>
+                ARCHIVE ANALYSIS
+            </span>
+
+            <span>
+                SUBJECT // XIAO
+            </span>
+
+        </div>
+
+
+        <div class="xiao-status-grid">
+
+            <div class="xiao-stat">
+
+                <span>
+                    MAIN STATUS
+                </span>
+
+                <strong>
+                    PERMANENT
+                </strong>
+
+            </div>
+
+
+            <div class="xiao-stat">
+
+                <span>
+                    META STATUS
+                </span>
+
+                <strong>
+                    YES.
+                </strong>
+
+            </div>
+
+
+            <div class="xiao-stat">
+
+                <span>
+                    BIAS LEVEL
+                </span>
+
+                <strong>
+                    CRITICAL
+                </strong>
+
+            </div>
+
+
+            <div class="xiao-stat">
+
+                <span>
+                    OBJECTIVITY
+                </span>
+
+                <strong>
+                    LOST
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         META THESIS
+    ========================================== -->
+
+    <div class="xiao-thesis">
+
+        <span class="thesis-label">
+            LONG-TERM RESEARCH PROJECT
+        </span>
+
+        <p>
+            Current thesis:
+        </p>
+
+        <h3>
+            Xiao is
+            <span>still meta.</span>
+        </h3>
+
+        <small>
+            PEER REVIEW // NOT ACCEPTING CRITICISM
+        </small>
+
+    </div>
+
+
+    <!-- =========================================
+         FINAL LOVE LETTER
+    ========================================== -->
+
+    <div class="xiao-ending">
+
+        <span class="xiao-ending-star">
+            ✦
+        </span>
+
+        <p class="xiao-ending-small">
+            Some characters become favorites.
+        </p>
+
+        <p class="xiao-ending-big">
+            Some become
+            <em>the favorite.</em>
+        </p>
+
+        <span class="xiao-ending-record">
+            RECORD STATUS // PERMANENTLY PRESERVED
+        </span>
+
+    </div>
+
+
+    <!-- =========================================
+         EXIT TO FINAL ARCHIVE
+    ========================================== -->
+
+    <a
+        href="#footer"
+        class="xiao-exit"
+    >
+        <span>
+            Close Beloved Record
+        </span>
+
+        <span>
+            ↓
+        </span>
+    </a>
+
+</section>
+
+<!-- ==================================================
+     09 / ARCHIVE CLOSED
+================================================== -->
+
+<footer class="archive-footer" id="footer">
+
+    <div class="footer-background" aria-hidden="true">
+
+        <div class="footer-glow"></div>
+
+        <span class="footer-star footer-star-one">✦</span>
+        <span class="footer-star footer-star-two">✧</span>
+
+        <div class="footer-orbit"></div>
+
+    </div>
+
+
+    <div class="footer-top">
+
+        <span>
+            ARCHIVE // 009
+        </span>
+
+        <span>
+            FINAL RECORD
+        </span>
+
+    </div>
+
+
+    <div class="footer-content">
+
+        <span class="footer-status">
+            CELESTIAL RECORD // COMPLETE
+        </span>
+
+        <h2>
+            Thank you for
+            <span>wandering through my Teyvat.</span>
+        </h2>
+
+        <p>
+            A personal archive of the characters,
+            places, memories and chaos that made
+            this journey worth remembering.
+        </p>
+
+        <span class="footer-symbol">
+            ✦
+        </span>
+
+    </div>
+
+
+    <div class="footer-archive-info">
+
+        <div>
+            <span>ARCHIVIST</span>
+            <strong>ISHA</strong>
+        </div>
+
+        <div>
+            <span>JOURNEY</span>
+            <strong>2020 — 2026</strong>
+        </div>
+
+        <div>
+            <span>STATUS</span>
+            <strong>ARCHIVED</strong>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            GENSHIN ARCHIVE
+        </span>
+
+        <a href="#home">
+            RETURN TO THE STARS ↑
+        </a>
+
+        <span>
+            END OF RECORD
+        </span>
+
+    </div>
+
+
+    <!-- extremely important research finding -->
+    <div class="footer-secret">
+        XIAO IS STILL META // THIS RECORD IS NOT OPEN FOR DISCUSSION
+    </div>
+
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/audio.js"></script>
+
+
+</body>
+
+</html>
